@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "IBM Plex Sans", "Segoe UI", sans-serif; background: #eef2f6; color: #102a43; font-variant-numeric: tabular-nums; }
+.layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); min-height: 100vh; }
+aside { background: #102a43; color: #e8eef5; padding: 24px 20px; display: flex; flex-direction: column; gap: 14px; }
+aside h1 { margin: 0 0 12px; font-size: 24px; }
+aside h2 { margin: 8px 0 0; font-size: 15px; }
+label { display: grid; gap: 6px; font-size: 14px; }
+label.row { display: flex; justify-content: space-between; align-items: center; }
+input[type="number"] { width: 90px; padding: 7px; border: 0; border-radius: 6px; font: inherit; }
+input[type="file"] { max-width: 100%; }
+small { color: #9fb3c8; }
+button { padding: 10px 16px; border: 0; border-radius: 6px; background: #2f80ed; color: white; font: inherit; font-weight: 500; cursor: pointer; }
+button:disabled { opacity: 0.6; }
+main { padding: 24px 32px; display: flex; flex-direction: column; gap: 16px; }
+header h2 { margin: 0; font-size: 26px; }
+header p, footer p { margin: 4px 0 0; color: #627d98; font-size: 14px; }
+.card { background: white; border: 1px solid #dbe3ec; border-radius: 10px; padding: 18px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.stats span { display: block; font-size: 13px; color: #627d98; }
+.stats strong { font-size: 26px; font-weight: 600; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+h3 { margin: 0 0 12px; font-size: 16px; }
+nav { display: flex; gap: 4px; margin-bottom: 12px; flex-wrap: wrap; }
+.tab { background: transparent; color: #627d98; }
+.tab.active { background: #e3eefc; color: #1a5fbf; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; text-align: right; border-bottom: 1px solid #e6ebf1; }
+th { font-size: 13px; font-weight: 500; color: #627d98; }
+th:first-child, td:first-child { text-align: left; }
+footer button { margin-right: 8px; }
+.down, .stats .down { color: #c0392b; }
+.error { color: #c0392b; }
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; }
+  main { padding: 16px; }
+}

@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE and OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private credentials
+credentials.json
+serviceAccountKey.json
+*.pem
+*.p12
+id_rsa
