@@ -1,6 +1,12 @@
 # InvestiScope
 Web application that analyses the historical performance and risk of an investment portfolio.
 
+## Screenshots
+
+![Dashboard overview](screenshots/dashboard.png)
+
+![Asset comparison](screenshots/comparisons.png)
+
 ## Stack
 Python, Pandas, NumPy, FastAPI (REST API), SQLite (SQL), React, Recharts, Vite, Git.
 
